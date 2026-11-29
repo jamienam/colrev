@@ -10,6 +10,6 @@
     "version": "0.1.0",
     "comment": "",
     "search_parameters": {
-        "url": "https://api.crossref.org/works?query.bibliographic="
+        "url": "https://api.crossref.org/works?query.bibliographic=Abst"
     }
 }
