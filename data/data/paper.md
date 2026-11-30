@@ -4,7 +4,7 @@ author: "Lisa Smith"
 bibliography: [data/data/sample_references.bib,data/data/non_sample_references.bib]
 figPrefix: "Figure"
 tblPrefix: "Table"
-csl: "https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl"
+csl: "data/data/apa.csl"
 ---
 
 # Abstract
